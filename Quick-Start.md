@@ -62,3 +62,6 @@ In some cases, you want to hard-use NPM's logic (Mostly if you're planning to pu
 
 ![executeg](https://azukaar.github.io/GuPM/wiki_GS-5.png)
 
+## Conclusion
+
+This was a very quick dive into how GuPM works, feel free to read more of the wiki, or checkout one of the medium article. Thanks for reading!
