@@ -27,7 +27,7 @@ you can save this file under `test.gs` and execute it with `g test`.
 
 GS does not support any fancy ES6 feature. It is also recommended for you to associate .gs extension with javascript in your IDE to get syntax highlighting until it is more widely spread.
 
-GS will give you all standard JS functions + you can check the whole list of additional functions available to you from GuPM, in here : 
+GS will give you all standard JS functions + you can check the whole list of additional functions available to you from GuPM, in here : https://github.com/azukaar/GuPM/wiki/GuScript-references
 
 They range from HTTP, Git, file management to simple cli-like tools like symlinks and pwd.
 
