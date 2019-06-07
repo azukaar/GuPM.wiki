@@ -3,8 +3,9 @@
 Welcome to GuPM's Wiki
 
 * [Quick start](https://github.com/azukaar/GuPM/wiki/quick-start)
-* [Repositories](https://github.com/azukaar/GuPM/wiki/repositories)
 * [Getting started with GuScript](https://github.com/azukaar/GuPM/wiki/getting-started-with-guscript)
+* [CLI references](https://github.com/azukaar/GuPM/wiki/cli-references)
+* [Repositories](https://github.com/azukaar/GuPM/wiki/repositories)
 * [GuScript references](https://github.com/azukaar/GuPM/wiki/guscript-references)
 * [How to create a Provider](https://github.com/azukaar/GuPM/wiki/how-to-create-a-provider)
 * [Provider API](https://github.com/azukaar/GuPM/wiki/provider-api)
