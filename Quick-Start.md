@@ -62,6 +62,18 @@ In some cases, you want to hard-use NPM's logic (Mostly if you're planning to pu
 
 ![gs5](https://azukaar.github.io/GuPM/wiki_GS-5.png)
 
+## Let's use webpack
+
+```bash
+# First, install dependencies
+
+g -p npm webpack webpack-cli webpack-dev-server
+
+# Then start webpack
+
+g webpack-dev-server
+```
+
 ## Conclusion
 
 This was a very quick dive into how GuPM works, feel free to read more of the wiki, or checkout one of the medium article. Thanks for reading!
