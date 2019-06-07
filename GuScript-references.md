@@ -120,20 +120,20 @@ console.log(readDir("path/"))
 ## Archives
 
 ### tar
-```
+```javascript
 var tarred = tar("path/to/folder")
 saveFileAt(tarred, "path/to/destination")
 ```
 
 ### untar
-```
+```javascript
 var tarFile = readFile("path/to/source")
 var unTarred = unzip(tarFile)
 saveFileAt(unTarred, "path/to/destination")
 ```
 
 ### unzip
-```
+```javascript
 var zipFile = readFile("path/to/source")
 var unzipped = unzip(zipFile)
 saveFileAt(unzipped, "path/to/destination")
@@ -231,6 +231,6 @@ saveLockDep("path/to/dep")
 ## Globals
 
 ### _OSNAME
-```
+```javascript
 console.log(_OSNAME) // windows - darwin - linux
 ```
