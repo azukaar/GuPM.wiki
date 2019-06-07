@@ -8,4 +8,4 @@ Welcome to GuPM's Wiki
 * [Repositories](https://github.com/azukaar/GuPM/wiki/repositories)
 * [GuScript references](https://github.com/azukaar/GuPM/wiki/guscript-references)
 * [How to create a Provider](https://github.com/azukaar/GuPM/wiki/how-to-create-a-provider)
-* [Provider API](https://github.com/azukaar/GuPM/wiki/provider-api)
+* [Provider Hooks API](https://github.com/azukaar/GuPM/wiki/provider-hooks-api)
