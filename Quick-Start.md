@@ -60,7 +60,7 @@ First, the recommended way is to continue to use gupm.json and install deps usin
 
 In some cases, you want to hard-use NPM's logic (Mostly if you're planning to publish a library to NPM) in which case you can do : `g install -p webpack`. Here, you're going to execute the "install" script of the NPM provider rather than the GuPM one. This affect will for example be that your dependency list will be saved in package.json instead of gupm.json.
 
-![executeg](https://azukaar.github.io/GuPM/wiki_GS-5.png)
+![gs5](https://azukaar.github.io/GuPM/wiki_GS-5.png)
 
 ## Conclusion
 
