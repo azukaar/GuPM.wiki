@@ -9,6 +9,8 @@ Building and distributing project is a long dated problem where various generati
 
 Based on those conclusion, it seems two major pain points are to be catered for: portability/maintainability on one side, and ease of use in the other. That's essentially why GuPM emboard GuScript: it is a subset of Javascript purely designed to allow developer to write project management scripts in a very portable way.
 
+Note: the [gupm_rc.gs](https://github.com/azukaar/GuPM/wiki/gupm_rc.gs) file is also written with gs.
+
 # Basics
 
 GuScript is easy to start with: it is based on JS. The language isn't typed, you can create function, and manage hashmap/array easily.
