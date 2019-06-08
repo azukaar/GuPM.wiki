@@ -6,7 +6,7 @@ Starting a GuPM repositories couldn't be simpler.
 g repo bootstrap
 ```
 
-This command will create a simple gupm_list.json in your folder, which will be the entry point of any further deployement.
+This command will create a simple gupm_repo.json in your folder, which will be the entry point of any further deployement.
 
 example of list file : 
 
