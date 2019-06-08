@@ -3,6 +3,7 @@
 Welcome to GuPM's Wiki
 
 * [Quick start](https://github.com/azukaar/GuPM/wiki/quick-start)
+* [The gupm.json file](https://github.com/azukaar/GuPM/wiki/gupm.json)
 * [Getting started with GuScript](https://github.com/azukaar/GuPM/wiki/getting-started-with-guscript)
 * [CLI references](https://github.com/azukaar/GuPM/wiki/cli-references)
 * [Repositories](https://github.com/azukaar/GuPM/wiki/repositories)
