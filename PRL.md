@@ -8,7 +8,7 @@ This is essentially a single string representation on where to get a package.
 provider    name    version
 ```
 
-The only exception are http(s) links that *can* point to specific repo:package.
+The only exception are http(s) links that *can* point to specific repo:package. When relevant, feel free to implemant repo-PRL in your own provider.
 
 ```
  http://  azukaar.github.io/GuPM-official/repo   provider-npm   @1.0.0
