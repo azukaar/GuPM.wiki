@@ -10,6 +10,7 @@
   * [postGetDependency](#postgetdependency)
   * [binaryInstall](#binaryinstall)
   * [saveDependencyList](#savedependencylist)
+  * [publish](#publish)
 
 ## getPackageConfig
 ### Description
@@ -118,3 +119,11 @@ Save the list of dependency after a new dependency has been added. It is advised
    * Url
 ### Default
 Save into gupm.json
+
+## publish
+### Description
+Publish the path folder.
+## Input
+ * Path
+### Default
+create and publish to a local gupm repo.
