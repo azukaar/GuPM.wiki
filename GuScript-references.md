@@ -83,19 +83,19 @@ var file = readJson("path/to/file")
 
 ### copyFiles
 ```javascript
-copyFile("file", "path/to/dest")
-copyFile(["file1", "file2"], "path/to/dest")
-copyFile(dir(".css"), "path/to/dest")
+copyFiles("file", "path/to/dest")
+copyFiles(["file1", "file2"], "path/to/dest")
+copyFiles(dir(".css"), "path/to/dest")
 ```
 
 ### writeJsonFile
 ```javascript
-copyFile("path/to/file", {foo: "bar"})
+writeJsonFile("path/to/file", {foo: "bar"})
 ```
 
 ### writeFile
 ```javascript
-copyFile("path/to/file", "Hello world!")
+writeFile("path/to/file", "Hello world!")
 ```
 
 ### mkdir
