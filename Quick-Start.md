@@ -10,6 +10,7 @@ GuPM in is a package manager written with the goal to unify the package manageme
 
  * Dependency management (g make / g install)
  * Scripts (g myscript.gs will execute your script in a cross-platforme way)
+ * Publish
  * Misc. (g env / g run / g ci / ...)
 
 # Getting started
