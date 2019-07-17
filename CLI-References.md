@@ -69,7 +69,7 @@ Read your gupm.json file for a "source" folder, will zip it and send it to a "de
 g self upgrade
 ```
 
-Download GuPM's new version. **if under Linux/Mac, don't forget to execute this command as SUDO**
+Download GuPM's new version
 
 > This command is currently incomplete, see #20 
 
