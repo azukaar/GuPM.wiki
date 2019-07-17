@@ -47,5 +47,3 @@ g publish
 
 Go back to the root of the git repo, and push your branch. Don't forget to write a friendly Readme, and let us know you created a plugin!
 
-More details on plugin creation [here]().
-
