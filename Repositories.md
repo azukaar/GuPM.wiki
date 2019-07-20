@@ -27,3 +27,24 @@ Packages are installable from your repo with:
 ```
 g install https://   yourrepo.io   :   package-name
 ```
+
+You can publish your packages with the "g publish" command.
+
+```
+g publish
+g publish java # sub repo "java"
+g publish windows # sub repo "windows"
+```
+
+then a user can install a package from a sub-repo :
+
+```
+g plugin install https://azukaar.github.io/GuPM-official/repo:java/jsonParser
+```
+
+It is useful to use sub-repos for OS-specific dependencies. (g publish windows, then mac and linux).
+Once published, you can automatically let GuPM switch sub-repo based on OS name.
+
+```
+g plugin install https://azukaar.github.io/GuPM-official/repo:OS/node
+```
