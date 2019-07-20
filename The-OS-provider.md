@@ -15,3 +15,11 @@ You can find the setup in ~/.gupm/gupm/gupm.json:
                 "windows": "chocolatey"
             }
 ```
+
+Alternatively when using a GUPM repo, you can use the keyword "OS" in the namespace in order to automatically switch sub-repo based on OS.
+
+```
+g plugin install https://azukaar.github.io/GuPM-official/repo:OS/node
+```
+
+See more in the "repositories" section of the wiki.
