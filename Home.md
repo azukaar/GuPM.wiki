@@ -10,4 +10,4 @@ Welcome to GuPM's Wiki
 * [GuScript references](https://github.com/azukaar/GuPM/wiki/guscript-references)
 * [How to create a Provider](https://github.com/azukaar/GuPM/wiki/how-to-create-a-provider)
 * [Provider Hooks API](https://github.com/azukaar/GuPM/wiki/provider-hooks-api)
-* [Provider Hooks API](https://github.com/azukaar/GuPM/wiki/The-OS-provider)
+* [The OS provider](https://github.com/azukaar/GuPM/wiki/The-OS-provider)
