@@ -234,3 +234,8 @@ saveLockDep("path/to/dep")
 ```javascript
 console.log(_OSNAME) // windows - darwin - linux
 ```
+
+### _DIRNAME
+```javascript
+console.log(_DIRNAME) // dir your script is executed from
+```
